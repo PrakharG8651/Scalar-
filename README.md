@@ -116,5 +116,5 @@ Stop Scalar.bat                 Stop the background server
 
 ## Installation guide
 
-For beginner-friendly, illustrated Windows instructions, open the [Scalar UI Installation Guide (PDF)](docs/Scalar_UI_Installation_Guide.pdf) or its [Markdown version](docs/Scalar_UI_Installation_Guide.md). The [full project documentation PDF](docs/documentation.pdf) also includes the updated Windows setup and run steps.
+For beginner-friendly, illustrated Windows instructions, open the [Scalar UI Installation Guide (PDF)](docs/Scalar_UI_Installation_Guide.pdf). The [full project documentation PDF](docs/documentation.pdf) also includes the updated Windows setup and run steps.
 
