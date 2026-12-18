@@ -118,3 +118,20 @@ Stop Scalar.bat                 Stop the background server
 
 For beginner-friendly, illustrated Windows instructions, open the [Scalar UI Installation Guide (PDF)](docs/Scalar_UI_Installation_Guide.pdf). The [full project documentation PDF](docs/documentation.pdf) also includes the updated Windows setup and run steps.
 
+## About the author
+
+Hi, I'm **Prakhar Gupta**. I build and share projects here. Find me on [GitHub](https://github.com/PrakharG8651).
+
+<table>
+  <tr>
+    <td valign="middle">
+      Open-source support<br>
+      <a href="https://buymeacoffee.com/orange8651">☕ Buy Me a Coffee</a>
+    </td>
+    <td align="right" valign="middle">
+      <a href="https://buymeacoffee.com/orange8651">
+        <img src="https://raw.githubusercontent.com/amshivang/amshivang/main/qr-code.png" alt="Scan to support Prakhar on Buy Me a Coffee" width="160">
+      </a>
+    </td>
+  </tr>
+</table>
